@@ -17,7 +17,9 @@ SECRET_KEY = os.getenv("SECRET_KEY")
 DEBUG = os.getenv("DEBUG") == "True"
 
 ALLOWED_HOSTS = os.getenv("ALLOWED_HOSTS").split(",")
-
+CSRF_TRUSTED_ORIGINS = [
+    "http://18.60.107.29",
+]
 # Application definition
 
 INSTALLED_APPS = [
